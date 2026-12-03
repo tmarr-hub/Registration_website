@@ -1,10 +1,10 @@
 from flask import Flask
 
-app = Flask(__name__)
+app = Flask(__Registration_website__)
 
 @app.route('/')
 def home():
     return "Welcome to my website!"
 
-if __name__ == '__main__':
+if __Registration_website__ == '__main__':
     app.run(debug=True)

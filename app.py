@@ -1,10 +1,10 @@
-from flask import Flask
+from flask import Flask, render_template
 
-app = Flask(__Registration_website__)
+app = Flask(__name__)
 
 @app.route('/')
-def home():
-    return "Welcome to my website!"
+def register():
+    return render_template('register.html')
 
-if __Registration_website__ == '__main__':
+if __name__ == '__main__':
     app.run(debug=True)
